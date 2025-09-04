@@ -1,0 +1,17 @@
+<html>
+    <body>
+        <form  method="POST">
+            {% csrf_token %}
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="" name="task_name"/>
+
+            <label for="description">Description</label>
+            <input id="description" type="text" placeholder="" name="task_description"/>
+                    
+            
+
+            <button>Add Task</button>
+
+        </form>
+    </body>
+</html>

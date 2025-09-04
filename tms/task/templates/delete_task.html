@@ -1,0 +1,12 @@
+<html>
+    <body>
+        <form  method="POST">
+            {% csrf_token %}
+            <label for="id">ID of Task</label>
+            <input id="id" type="text" placeholder="" name="task_id"/>        
+
+            <button>Delete Task</button>
+
+        </form>
+    </body>
+</html>

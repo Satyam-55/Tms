@@ -1,0 +1,12 @@
+<html>
+    <body>
+        <form  method="POST">
+            {% csrf_token %}
+            <label for="id">ID of User</label>
+            <input id="id" type="text" placeholder="" name="user_id"/>        
+
+            <button>Delete User</button>
+
+        </form>
+    </body>
+</html>
